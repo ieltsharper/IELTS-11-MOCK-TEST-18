@@ -1,0 +1,235 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>How to become a tea taster</strong></p><p class=\"n-h\"><strong>What the training involves</strong></p><ul><li>A trainee tea taster mainly works in the company’s [[1]]</li></ul><p>He/she learns how to:</p><ul><li>taste the tea using a [[2]]</li><li>give a [[3]] to samples of tea according to their quality</li><li>select the right size of leaves for teabags</li><li>remember the [[4]] of different kinds of tea.</li></ul><ul><li>He/she only qualifies after [[5]] of training.</li></ul><p class=\"n-h\"><strong>What the tea company is looking for in new staff</strong></p><ul><li>a degree ([[6]] is an advantage)</li><li>able to do [[7]] quickly</li><li>ability to distinguish different kinds of [[8]] accurately</li><li>effective [[9]] skills in different situations</li><li>being prepared to [[10]]</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 11,
+     "to": 14,
+     "head": "Questions 11–14",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 11,
+       "q": "When did Pioneer Historical Village open to the public?",
+       "options": {
+        "A": "1962",
+        "B": "1970",
+        "C": "1980"
+       }
+      },
+      {
+       "n": 12,
+       "q": "How much will each adult in the group pay for a ticket?",
+       "options": {
+        "A": "$11.00",
+        "B": "$12.50",
+        "C": "$16.00"
+       }
+      },
+      {
+       "n": 13,
+       "q": "What sort of demonstration will the visitors be able to watch?",
+       "options": {
+        "A": "an unusual approach to baking bread",
+        "B": "a quick way of making candles",
+        "C": "a traditional method of making sweets"
+       }
+      },
+      {
+       "n": 14,
+       "q": "What kind of experience with animals can visitors have at Pioneer Village?",
+       "options": {
+        "A": "gathering eggs",
+        "B": "milking cows",
+        "C": "feeding goats"
+       }
+      }
+     ],
+     "title": "Pioneer Historical Village"
+    },
+    {
+     "type": "select",
+     "from": 15,
+     "to": 20,
+     "head": "Questions 15–20",
+     "instr": [
+      "Label the map below.",
+      "Choose the correct letter, <strong>A–K</strong>, next to Questions 15–20."
+     ],
+     "img": "img/village-map.png",
+     "imgAlt": "Map of Pioneer Historical Village with places marked A to K",
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+     ],
+     "items": [
+      {
+       "n": 15,
+       "t": "Schoolhouse"
+      },
+      {
+       "n": 16,
+       "t": "Mill"
+      },
+      {
+       "n": 17,
+       "t": "Stables"
+      },
+      {
+       "n": 18,
+       "t": "Doctor’s Office"
+      },
+      {
+       "n": 19,
+       "t": "Hotel"
+      },
+      {
+       "n": 20,
+       "t": "Workshop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "multi",
+     "from": 21,
+     "to": 22,
+     "head": "Questions 21 and 22",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which TWO things do Annie and Ryan agree are surprising about people’s behaviour and attitudes to waste disposal?",
+     "options": {
+      "A": "People like to be reminded about what to recycle.",
+      "B": "People often forget what is dangerous.",
+      "C": "People are prepared to pay more for safer products.",
+      "D": "People recycle cheap items less often than expensive ones.",
+      "E": "People think waste disposal is boring."
+     }
+    },
+    {
+     "type": "multi",
+     "from": 23,
+     "to": 24,
+     "head": "Questions 23 and 24",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which TWO things does Annie think will improve recycling rates in the local area?",
+     "options": {
+      "A": "giving people financial rewards for recycling",
+      "B": "giving a fine to households which don’t recycle",
+      "C": "involving children in more schemes",
+      "D": "passing laws which require local councils to recycle more",
+      "E": "having more research on people’s current habits"
+     }
+    },
+    {
+     "type": "box",
+     "from": 25,
+     "to": 30,
+     "head": "Questions 25–30",
+     "instr": [
+      "What advice do Ryan and Annie agree should be given about each of the following types of waste?",
+      "Choose <strong>SIX</strong> answers from the box and write the correct letter, <strong>A–H</strong>, next to Questions 25–30."
+     ],
+     "boxTitle": "Advice",
+     "options": {
+      "A": "should be disposed of more regularly",
+      "B": "should have better labelling",
+      "C": "should normally be used up completely",
+      "D": "should be saved for later disposal",
+      "E": "should be made available for others’ use",
+      "F": "should be repaired rather than thrown away",
+      "G": "should be further modified to be made less harmful",
+      "H": "should be retained and used for different purposes"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 25,
+       "t": "paint"
+      },
+      {
+       "n": 26,
+       "t": "batteries"
+      },
+      {
+       "n": 27,
+       "t": "some medicines"
+      },
+      {
+       "n": 28,
+       "t": "pesticides"
+      },
+      {
+       "n": 29,
+       "t": "tyres"
+      },
+      {
+       "n": 30,
+       "t": "fridges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD ONLY</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Whale Shark Conservation Field Trip</strong></p><p class=\"n-h\"><strong>Background</strong></p><ul><li>Whale sharks are the world’s biggest fish.</li></ul><p>Comparison with whales:</p><ul><li>Similarities: They’re large and they feed on plankton and krill.</li><li>Differences: They stay near the [[31]] and they lack any actual [[32]].</li></ul><ul><li>A large number head to the waters off Ningaloo, Western Australia, each year.</li><li>The coral reef, where the whale sharks feed, is unusually close to the [[33]].</li></ul><p class=\"n-h\"><strong>Research centre activities</strong></p><p>Existing methods of monitoring whale sharks are imperfect:</p><ul><li>tracking devices attached to the whale shark’s [[34]] (these are expensive and unreliable)</li><li>from a [[35]] (this is imprecise)</li></ul><p>New research project on whale shark feeding habits:</p><ul><li>Analysis of plankton shows different amounts of [[36]] varieties.</li><li>Researchers are comparing plankton data using special maps.</li></ul><ul><li>Study on the impact of humans on whale shark behaviour: noise caused whale sharks to [[37]].</li></ul><p>Community outreach programme – The whale shark race:</p><ul><li>A mature whale is tagged and assigned to a [[38]] to follow.</li><li>Results are displayed on the research centre website.</li></ul><p class=\"n-h\"><strong>Conservation and management</strong></p><ul><li>Record any [[39]] to whale sharks in photo-identification libraries.</li><li>Ban scuba activities as whale sharks are affected by the [[40]] the activities produce.</li></ul>"
+    }
+   ]
+  }
+ ]
+}
